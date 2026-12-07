@@ -1,0 +1,28 @@
+# Bí mật - TUYỆT ĐỐI không đưa lên GitHub
+.env
+.env.*
+!.env.example
+
+# Database (chứa dữ liệu kỷ luật)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Log
+*.log
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/ 
